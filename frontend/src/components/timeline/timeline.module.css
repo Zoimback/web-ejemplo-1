@@ -1,0 +1,222 @@
+.timeline {
+  position: relative;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 104px 6% 128px 12%;
+  timeline-scope: --trajectory;
+}
+
+.axisLabel {
+  position: absolute;
+  top: 110px;
+  left: 3%;
+  color: #c0cad4;
+  font-family: var(--font-hubot-sans), sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  writing-mode: vertical-rl;
+}
+
+.list {
+  position: relative;
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0 0 0 42px;
+  list-style: none;
+  view-timeline-name: --trajectory;
+  view-timeline-axis: block;
+}
+
+.trackLayer {
+  position: absolute;
+  top: 104px;
+  right: 0;
+  bottom: 128px;
+  left: calc(12% - 5px);
+}
+
+.track,
+.progress {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 1px;
+}
+
+.track {
+  background: #6fa8dc45;
+}
+
+.progress {
+  transform: scaleY(1);
+  transform-origin: top;
+  background: linear-gradient(#6fa8dc, #e8b868);
+}
+
+.milestone {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 0.85fr);
+  column-gap: 48px;
+  min-height: 330px;
+  padding: 0 0 84px;
+  view-timeline-name: --milestone;
+  view-timeline-axis: block;
+}
+
+.marker {
+  position: absolute;
+  top: 6px;
+  left: -47px;
+  width: 9px;
+  height: 9px;
+  border: 1px solid #6fa8dc;
+  border-radius: 50%;
+  background: var(--color-space);
+}
+
+.meta {
+  display: flex;
+  grid-column: 1;
+  align-items: center;
+  gap: 14px;
+  color: #c0cad4;
+  font-family: var(--font-hubot-sans), sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.meta time {
+  color: var(--color-amber);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.meta span {
+  padding-left: 14px;
+  border-left: 1px solid #536274;
+  color: #c0cad4;
+}
+
+.milestone h2 {
+  grid-column: 1;
+  max-width: 15ch;
+  margin: 22px 0 14px;
+  color: var(--color-white);
+  font-family: var(--font-hubot-sans), sans-serif;
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.milestone p {
+  grid-column: 1;
+  max-width: 58ch;
+  margin: 0;
+  color: #d1d5db;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.image {
+  grid-column: 2;
+  grid-row: 1 / span 4;
+  align-self: center;
+  overflow: hidden;
+  border: 1px solid #ffffff24;
+}
+
+.image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.index {
+  position: absolute;
+  right: 0;
+  bottom: 74px;
+  color: #8a94a6;
+  font-family: var(--font-hubot-sans), sans-serif;
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes timeline-grow {
+      from { transform: scaleY(0); }
+      to { transform: scaleY(1); }
+    }
+
+    @keyframes milestone-enter {
+      from { translate: 0 14px; }
+      to { translate: 0 0; }
+    }
+
+    .progress {
+      animation: timeline-grow auto linear both;
+      animation-timeline: --trajectory;
+      animation-range: entry 50% exit 50%;
+    }
+
+    .milestone {
+      animation: milestone-enter auto linear both;
+      animation-timeline: view(block);
+      animation-range: entry 10% cover 35%;
+    }
+  }
+}
+
+.list.timeline-fallback .progress {
+  transform: scaleY(var(--timeline-progress, 0));
+}
+
+@media (max-width: 700px) {
+  .timeline {
+    padding: 72px 6% 88px 14%;
+  }
+
+  .axisLabel {
+    left: 4%;
+    top: 80px;
+    font-size: 8px;
+  }
+
+  .list {
+    padding-left: 26px;
+  }
+
+  .trackLayer {
+    left: calc(14% - 5px);
+  }
+
+  .milestone {
+    display: block;
+    min-height: auto;
+    padding-bottom: 64px;
+  }
+
+  .marker {
+    left: -31px;
+  }
+
+  .milestone h2 {
+    margin-top: 17px;
+    font-size: 26px;
+  }
+
+  .milestone p {
+    font-size: 13px;
+  }
+
+  .image {
+    display: block;
+    margin-top: 22px;
+  }
+
+  .index {
+    bottom: 48px;
+  }
+}

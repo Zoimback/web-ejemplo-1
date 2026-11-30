@@ -2,6 +2,30 @@
 
 Base reutilizable para desarrollar webs con GitHub Copilot en Visual Studio Code. Incluye una aplicación Next.js, una API independiente, pruebas por capa y un flujo SDD de Spec Kit.
 
+## Meridian Orbital
+
+Este repositorio también contiene una web demostrativa de Meridian Orbital, una empresa espacial ficticia. Sus cifras, hitos, vacantes, personas y sedes son contenido inventado y no representan resultados reales. La web es una exportación estática de Next.js, preparada para GitHub Pages bajo `/web-ejemplo-1/`; no usa backend, analítica ni almacenamiento de datos.
+
+Las imágenes originales se guardan en `frontend/assets/images/`. Para los nombres exactos, prompts, medidas y encuadres consulta [image-prompts.md](specs/001-space-company-site/image-prompts.md). El build las convierte a AVIF/WebP y genera PNG de compatibilidad; los archivos derivados bajo `frontend/public/` no se versionan.
+
+Desarrollo local:
+
+```powershell
+npm install --legacy-peer-deps
+npm run dev:frontend
+```
+
+Para probar la exportación bajo la subruta de Pages:
+
+```powershell
+$env:NEXT_PUBLIC_BASE_PATH="/web-ejemplo-1"
+$env:NEXT_PUBLIC_SITE_URL="https://zoimback.github.io/web-ejemplo-1"
+npm run build --workspace @web-template/frontend
+npm run preview --workspace @web-template/frontend
+```
+
+La vista previa se sirve en `http://localhost:4173/web-ejemplo-1/`. El workflow `Deploy GitHub Pages` publica `main`; en GitHub configura **Settings → Pages → Build and deployment → Source: GitHub Actions**. Los tests E2E construyen y prueban la exportación bajo la misma subruta.
+
 ## Empezar
 
 Requisitos: Node.js 22.12 o posterior, npm y Visual Studio Code con GitHub Copilot.
