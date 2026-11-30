@@ -1,0 +1,235 @@
+[
+  {
+    "name": "logo-mark",
+    "width": 1024,
+    "height": 1024,
+    "widths": [
+      64,
+      128
+    ],
+    "formats": [
+      "webp"
+    ],
+    "color": "#f8f8f8"
+  },
+  {
+    "name": "og-image",
+    "width": 1200,
+    "height": 630,
+    "widths": [
+      1200
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#080808"
+  },
+  {
+    "name": "hero-earth",
+    "width": 3840,
+    "height": 1400,
+    "widths": [
+      960,
+      1600,
+      2560,
+      3840
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#080808"
+  },
+  {
+    "name": "hero-earth-mobile",
+    "width": 1200,
+    "height": 1800,
+    "widths": [
+      600,
+      900
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#080808"
+  },
+  {
+    "name": "cap-launchers",
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#184888"
+  },
+  {
+    "name": "cap-satellites",
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#080808"
+  },
+  {
+    "name": "cap-orbital-services",
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#080808"
+  },
+  {
+    "name": "banner-trayectoria",
+    "width": 2400,
+    "height": 900,
+    "widths": [
+      800,
+      1600
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#080818"
+  },
+  {
+    "name": "banner-trabaja",
+    "width": 2400,
+    "height": 900,
+    "widths": [
+      800,
+      1600
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#081818"
+  },
+  {
+    "name": "banner-contacto",
+    "width": 2400,
+    "height": 900,
+    "widths": [
+      800,
+      1600
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#080808"
+  },
+  {
+    "name": "hito-2011-fundacion",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#080808"
+  },
+  {
+    "name": "hito-2014-motor",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#181818"
+  },
+  {
+    "name": "hito-2017-primer-satelite",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#9898a8"
+  },
+  {
+    "name": "hito-2019-primer-lanzamiento",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#080808"
+  },
+  {
+    "name": "hito-2022-reutilizacion",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#283858"
+  },
+  {
+    "name": "hito-2025-constelacion",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "color": "#080808"
+  }
+]
