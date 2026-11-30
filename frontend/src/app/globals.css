@@ -1,0 +1,54 @@
+:root {
+  color-scheme: light;
+  background: #f5f7f4;
+  color: #17231d;
+  font-family: "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+main {
+  display: grid;
+  min-height: 100vh;
+  align-content: center;
+  justify-items: start;
+  gap: 1rem;
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+p {
+  max-width: 38rem;
+  margin: 0;
+  line-height: 1.65;
+}
+
+.eyebrow {
+  color: #38644d;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h1 {
+  max-width: 12ch;
+  margin: 0;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  line-height: 1;
+}
+
+a {
+  color: #205e43;
+  font-weight: 650;
+  text-underline-offset: 0.2em;
+}

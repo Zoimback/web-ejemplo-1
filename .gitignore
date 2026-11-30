@@ -1,0 +1,17 @@
+# Playwright CLI output (may contain credentials)
+.playwright-cli/
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+coverage/
+playwright-report/
+test-results/
+frontend/AGENTS.md
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example

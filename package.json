@@ -1,0 +1,21 @@
+{
+  "name": "web-template",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace @web-template/frontend",
+    "dev:backend": "npm run dev --workspace @web-template/backend",
+    "build": "npm run build --workspace @web-template/frontend && npm run build --workspace @web-template/backend",
+    "lint": "npm run lint --workspace @web-template/frontend && npm run lint --workspace @web-template/backend",
+    "test": "npm run test:frontend && npm run test:backend",
+    "test:frontend": "npm test --workspace @web-template/frontend",
+    "test:backend": "npm test --workspace @web-template/backend",
+    "test:e2e": "npm run test:e2e --workspace @web-template/frontend"
+  }
+}
